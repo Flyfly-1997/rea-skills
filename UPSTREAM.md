@@ -4,4 +4,4 @@
 
 上游目录：`.agents/skills/reverse-engineer-anything`
 
-最近一次内容同步的来源提交：`113368cc82a55668f35df8ba9b076bd20a41bea0`
+最近一次内容同步的来源提交：`6a32870fa789b51f19e23daf1b6248befff7f917`
